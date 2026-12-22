@@ -55,7 +55,6 @@ fn calculate_distance(previous: Option<char>, current: char) -> i32 {
     //find index for current
     let current_in = ACCEPTED_CHARS.iter().position(|&x| x == current).unwrap();
 
-    //if current is smaller, add them
     if prev_in < current_in {
         return (current_in - prev_in) as i32
     }
