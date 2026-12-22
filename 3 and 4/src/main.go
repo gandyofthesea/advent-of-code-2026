@@ -69,7 +69,7 @@ func calculateDistance(previous, current rune) int32 {
 }
 
 func readInstructions() (string, error) {
-	content, err := os.ReadFile("../data.txt")
+	content, err := os.ReadFile("data.txt")
 	if err != nil {
 		return "", err
 	}
